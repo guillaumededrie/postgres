@@ -2,11 +2,10 @@ name: build
 
 on:
   push:
-    branches: [main]
-  pull_request:
-  schedule:
-    - cron: "0 4 * * 1" # weekly rebuild to pick up base image and package updates
-  workflow_dispatch:
+    branches:
+      - main
+    paths:
+      - 'Dockerfile'
 
 permissions:
   contents: read
